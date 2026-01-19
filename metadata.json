@@ -1,0 +1,9 @@
+
+{
+  "name": "JARVIS Virtual Concierge",
+  "description": "A high-fidelity desktop voice assistant inspired by Iron Man's JARVIS, featuring real-time voice interaction, web search grounding, and persistent memory.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
